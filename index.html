@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Web Personal - Katherine Vargas Mena</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header>
+        <h1>Web Personal - Katherine Vargas Mena</h1>
+    </header>
+
+    <main>
+        <section class="perfil">
+            <h2>Estudiante de Ingeniería en Software</h2>
+            <h3> Asignatura de "Aplicaciones WEB"</h3>
+            
+            <h4>"Confía en el Señor de todo corazón, y no en tu propia inteligencia. Reconócelo en todos tus caminos, y él allanará tus sendas."</h4>
+            <h4> Proverbios 3:5-6</h4>
+        </section>
+
+        <section class="contenedor-calculadora">
+            <div class="calculadora">
+                <div class="pantalla" id="pantalla">0</div>
+                <div class="botones">
+                    <button class="btn accion" onclick="limpiar()">C</button>
+                    <button class="btn accion" onclick="borrar()">←</button>
+                    <button class="btn operacion" onclick="agregar('/')">÷</button>
+                    <button class="btn operacion" onclick="agregar('*')">×</button>
+                    
+                    <button class="btn numero" onclick="agregar('7')">7</button>
+                    <button class="btn numero" onclick="agregar('8')">8</button>
+                    <button class="btn numero" onclick="agregar('9')">9</button>
+                    <button class="btn operacion" onclick="agregar('-')">-</button>
+                    
+                    <button class="btn numero" onclick="agregar('4')">4</button>
+                    <button class="btn numero" onclick="agregar('5')">5</button>
+                    <button class="btn numero" onclick="agregar('6')">6</button>
+                    <button class="btn operacion" onclick="agregar('+')">+</button>
+                    
+                    <button class="btn numero" onclick="agregar('1')">1</button>
+                    <button class="btn numero" onclick="agregar('2')">2</button>
+                    <button class="btn numero" onclick="agregar('3')">3</button>
+                    <button class="btn igual" onclick="calcular()">=</button>
+                    
+                    <button class="btn numero cero" onclick="agregar('0')">0</button>
+                    <button class="btn numero" onclick="agregar('.')">.</button>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <script src="script.js"></script>
+</body>
+</html>
